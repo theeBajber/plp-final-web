@@ -7,7 +7,7 @@ This project was built using **HTML5, CSS3, and JavaScript**, and deployed for p
 ---
 
 ## 🌐 Live Demo
-🔗 [View Website](https://your-deployment-link-here.com)
+🔗 [View Website](https://plp-final-web.vercel.app)
 
 ---
 
